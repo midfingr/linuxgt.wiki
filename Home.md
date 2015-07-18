@@ -1,3 +1,3 @@
 Welcome to the linuxgt wiki!
 
-Here are some [**screen shots**](https://github.com/midfingr/linuxgt/wiki/ScreenShots)
+Please use the side navigation for screen shots and howto's 
