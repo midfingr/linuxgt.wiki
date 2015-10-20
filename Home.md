@@ -1,6 +1,6 @@
 Welcome to the LinuxGT wiki!
 
-LinuxGT is available here on GitHub at: https://github.com/midfingr/linuxgt
+LinuxGT is available on SourceForge at: http://sourceforge.net/projects/linuxgt/
 
 Installation instructions can be found on YouTube at: https://youtu.be/0_MX61iyXAM
 
